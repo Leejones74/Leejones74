@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Lee 👋
 
-<!--
-**Leejones74/Leejones74** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work in Ad Operations, these are some of my skills, {Client service, Managing campaigns * direct * programmatic/PMP * podcast * video * audio, using GAM * Magnite}. I'm now building my skills in data analysis, with a focus on SQL and data visualisation.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ... SQL project - Impact of AI on the Job Market 
-- 🌱 I’m currently learning ...SQL, Tableau, Programmatic Demand 
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...joneslee979@gmail.com
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
---> 
+
+## 🔍 What I'm working on
+
+- **AI & the Job Market**: an analysis of how AI is changing job demand, skills and salaries, using SQL for the analysis and Tableau for the dashboard. → [View project](Repo link*)
+
+ ## 🛠️ Skills
+
+- **SQL**: filtering and aggregation, functions
+
+- **Tableau**: dashboards and visual storytelling
+
+- **Ad Ops**: 
+
+ 
+
+## 📈 Currently learning
+
+- Data Visualisation techniques in Tableau for Data Story telling
+
+- Correlated & Non Correlated SubQueries in SQL  
+
+ 
+
+## 📫 Get in touch
+
+- [LinkedIn](www.linkedin.com/in/leejones1974
+)
+
+- Email: joneslee979@gmail.com
+
+ {}. I'm now building my skills in data analysis, with a focus on SQL and data visualisation.
+
+
+
+ 
+
+## 📫 Get in touch
+
+- [LinkedIn](link_URL)
+
+- Email: EMAIL@gmail.com
+
