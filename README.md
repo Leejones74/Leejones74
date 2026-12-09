@@ -28,7 +28,7 @@ I work in Ad Operations, these are some of my skills, {Client service, Managing 
 
 ## 📫 Get in touch
 
-- [LinkedIn]( linkedin.com/in/jones-lee7
+- [LinkedIn](linkedin.com/in/jones-lee7
 )
 
 - Email: joneslee979@gmail.com
